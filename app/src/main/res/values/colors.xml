@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shop_primary">#4A148C</color>
+    <color name="shop_primary_dark">#310B61</color>
+    <color name="shop_on_primary">#FFFFFF</color>
+    <color name="shop_surface">#F7F5FB</color>
+    <color name="shop_on_surface">#1C1B1F</color>
+    <color name="shop_muted">#757575</color>
+    <color name="shop_accent">#7C4DFF</color>
+    <color name="shop_sale">#D32F2F</color>
+    <color name="shop_promo_bg">#221738</color>
+</resources>

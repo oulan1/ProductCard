@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Shop" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/shop_primary</item>
+        <item name="colorPrimaryDark">@color/shop_primary_dark</item>
+        <item name="colorAccent">@color/shop_accent</item>
+        <item name="android:windowBackground">@color/shop_surface</item>
+        <item name="android:textColorPrimary">@color/shop_on_surface</item>
+    </style>
+
+    <style name="Theme.Shop.PromoBlock" parent="ThemeOverlay.AppCompat.Dark">
+        <item name="android:textColorPrimary">@color/shop_on_primary</item>
+        <item name="colorAccent">@color/shop_accent</item>
+    </style>
+</resources>

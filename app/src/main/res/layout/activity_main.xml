@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <FrameLayout
+            android:id="@+id/frameLayout"
+            android:layout_width="0dp"
+            android:layout_height="200dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/imageCover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@null"
+                app:srcCompat="@color/shop_primary" />
+
+            <ImageView
+                android:id="@+id/imageProduct"
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/product_name"
+                android:scaleType="centerCrop"
+                app:srcCompat="@drawable/product_main" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/productInfoContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/frameLayout">
+
+            <TextView
+                android:id="@+id/productTitle"
+                style="@style/ProductTitle"
+                android:text="@string/product_name" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/priceSale"
+                    style="@style/ProductPrice.Sale"
+                    android:text="@string/product_sale_price" />
+
+                <TextView
+                    android:id="@+id/priceOld"
+                    style="@style/ProductPrice.Old"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/product_old_price" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/promoContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/shop_promo_bg"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:theme="@style/Theme.Shop.PromoBlock">
+
+                <TextView
+                    android:id="@+id/discountBadge"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/product_discount"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabsContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="12dp"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/productInfoContainer">
+
+            <TextView
+                android:id="@+id/tabDescription"
+                style="@style/SectionTab"
+                android:layout_weight="1"
+                android:text="@string/tab_description"
+                android:textColor="@color/shop_accent" />
+
+            <TextView
+                android:id="@+id/tabSpecs"
+                style="@style/SectionTab"
+                android:layout_weight="1"
+                android:text="@string/tab_specs" />
+
+            <TextView
+                android:id="@+id/tabReviews"
+                style="@style/SectionTab"
+                android:layout_weight="1"
+                android:text="@string/tab_reviews" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/detailsContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tabsContainer">
+
+            <TextView
+                android:id="@+id/productDetailsText"
+                style="@style/ProductDetails"
+                android:text="@string/text_description" />
+
+            <TextView
+                android:id="@+id/similarTitle"
+                style="@style/ProductTitle"
+                android:layout_marginTop="16dp"
+                android:text="@string/similar_title"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:columnCount="3"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/detailsContainer">
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_1" />
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_2" />
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_3" />
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_4" />
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_5" />
+
+            <ImageView
+                style="@style/SimilarPhoto"
+                android:contentDescription="@null"
+                app:srcCompat="@drawable/similar_6" />
+        </GridLayout>
+
+        <LinearLayout
+            android:id="@+id/buttonsContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="12dp"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/gridLayout">
+
+            <Button
+                android:id="@+id/btnShare"
+                style="@style/ShopButton"
+                android:layout_weight="1"
+                android:text="@string/btn_share" />
+
+            <Button
+                android:id="@+id/btnExport"
+                style="@style/ShopButton"
+                android:layout_weight="1"
+                android:text="@string/btn_export" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="16dp"
+            android:text="@string/btn_about"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonsContainer" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Карточка товара</string>
+
+    <string name="product_name">Механическая клавиатура KeyPro 75%</string>
+    <string name="product_old_price">9 990 ₽</string>
+    <string name="product_sale_price">6 490 ₽</string>
+    <string name="product_discount">Скидка −35% по промокоду</string>
+
+    <string name="tab_description">Описание</string>
+    <string name="tab_specs">Хар-ки</string>
+    <string name="tab_reviews">Отзывы</string>
+
+    <string name="text_description">Компактная беспроводная механическая клавиатура с подсветкой, шумоизоляцией корпуса и возможностью горячей замены переключателей.</string>
+    <string name="text_specs">Формат: 75% (84 клавиши)\nПереключатели: Linear Red (Hot-Swap)\nПодключение: Bluetooth 5.1 / 2.4 ГГц / USB-C\nАккумулятор: 4000 мА·ч</string>
+    <string name="text_reviews">Оценка 4.9 / 5 (142 отзыва)\n• Мягкий ход клавиш, тихий тайпинг.\n• Держит заряд почти 2 недели без подсветки.</string>
+
+    <string name="similar_title">Похожие товары</string>
+
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="btn_about">О магазине</string>
+    <string name="share_text">Смотри какой товар: %1$s — всего за %2$s (%3$s)</string>
+    <string name="dialog_export_title">Экспорт карточки</string>
+    <string name="dialog_export_message">Сохранить данные о товаре в текстовый файл?</string>
+    <string name="export_success">Карточка сохранена в файл</string>
+    <string name="export_error">Ошибка записи файла</string>
+    <string name="theme_name">Theme.Shop</string>
+
+    <string name="about_title">О магазине</string>
+    <string name="about_info">Магазин периферии ouStore\nОфициальная гарантия: 12 месяцев\nДоставка по РФ: 1–3 дня\nВозврат товара: в течение 14 дней</string>
+    <string name="btn_close">Закрыть</string>
+</resources>
